@@ -10,8 +10,17 @@ class Codechef
 		Scanner sc = new Scanner(System.in);
 		int g = sc.nextInt();
 		int r = sc.nextInt();
-		int t = sc.nextint();
+		int t = sc.nextInt();
 		
+		int rem = t % (g + r);
+		
+		if(rem < g)
+		{
+		    System.out.println("Green");
+		}
+		else{
+		    System.out.println("Red");
+		}
 
 	}
 }
